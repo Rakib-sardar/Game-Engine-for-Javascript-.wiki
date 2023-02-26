@@ -12,3 +12,4 @@ Js :
  screen.solidShader("#000000");  
  screen.MKflex()  
  screen.ScrollOff()  
+Open html file in your browser and you able see a black screen
